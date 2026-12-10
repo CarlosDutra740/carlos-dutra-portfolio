@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Carlos Dutra, engenheiro eletricista</title>
+  <meta name="description" content="Portfólio profissional de Carlos Dutra, engenheiro eletricista, com projetos em automação, BIM, inteligência artificial e sistemas elétricos.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500&family=Barlow+Semi+Condensed:wght@600&display=swap" rel="stylesheet">
+  <style>
+    :root{color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+    html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+    body{margin:0;background:#0f172a linear-gradient(#1f2d4a55 1px,transparent 1px) 0 0/100% 40px;color:#e2e8f0;font:16px/1.6 Barlow,system-ui,sans-serif}
+    main{max-width:860px;margin:auto;padding:32px 20px}
+    h1,h2,h3{font-family:'Barlow Semi Condensed',sans-serif;line-height:1.15;margin:0}
+    h1{font-size:clamp(44px,10vw,76px)}h2{font-size:28px;margin:56px 0 18px}h3{font-size:20px}
+    a{color:#00f0ff}p{margin:8px 0;max-width:70ch}
+    .role{font-size:22px;color:#00ff88}
+    .bus{list-style:none;margin:0;padding:0 0 0 34px;border-left:4px solid #ffaa00}
+    .bus li{position:relative;margin-bottom:30px}
+    .bus li::before{content:"";position:absolute;left:-34px;top:11px;width:22px;height:2px;background:#ffaa00}
+    .bus li::after{content:"";position:absolute;left:-14px;top:5px;width:10px;height:10px;border:2px solid #ffaa00;background:#0f172a}
+    .when{color:#94a3b8}.demo{border:1px solid #334155;border-radius:6px;background:#111c33;padding:18px;margin-bottom:16px}
+    iframe{width:100%;height:80vh;border:0;margin-top:12px;border-radius:4px}
+    button{font:inherit;background:#00ff88;color:#0f172a;border:0;border-radius:4px;padding:8px 16px;cursor:pointer}
+    .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+    ul.plain{padding-left:18px;margin:8px 0}
+  </style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Carlos Dutra</h1>
+  <div class="role">Engenheiro eletricista</div>
+  <p>Integro engenharia, tecnologia e análise de dados: projetos elétricos, manutenção industrial, eletrônica, BIM e inteligência artificial para aumentar eficiência, reduzir custos e modernizar processos.</p>
+  <p><a href="#projeto">Ver projetos em 3D</a> &nbsp; <a href="#contato">Falar comigo</a></p>
+</header>
+
+<section id="projeto">
+  <h2>Projetos interativos</h2>
+  <div class="demo"><h3>Automação de túnel: emboque supervisionado</h3><p>Referência ao trabalho na Enprodes. Ventilação, iluminação, sinalização, painel de mensagem e cancela respondendo a cenários de operação. Demonstração ilustrativa, desenvolvida com apoio de IA.</p><button data-sim="tun">Abrir simulação</button></div>
+  <div class="demo"><h3>Casa inteligente: sala de cinema</h3><p>Referência ao trabalho na Controlart. Um celular controla cenas de filme, festa e aconchego, com luz, cortina e som. Demonstração ilustrativa, desenvolvida com apoio de IA.</p><button data-sim="casa">Abrir simulação</button></div>
+  <div class="demo"><h3>Gêmeo digital: subestação retificadora de 3000 Vcc, 12 pulsos</h3><p>Protótipo conceitual em Three.js, desenvolvido com apoio de IA. Mostra o fluxo de energia da rede à catenária, com osciloscópio e carga variável. Valores ilustrativos.</p><button id="open">Abrir simulação</button><div id="slot"></div></div>
+</section>
+
+<section>
+  <h2>Experiência</h2>
+  <ol class="bus" reversed>
+    <li><h3>Enprodes, consultoria de engenharia</h3><div class="when">Setembro de 2025 a outubro de 2026</div><p>Projeto de automação de túneis. Modelos digitais, cálculos e documentação de projeto, planejamento e coordenação multidisciplinar. Modelagem BIM, parametrização em Dynamo, diagramas de dados, infraestrutura cabeada, lógicas de automação e supervisórios.</p></li>
+    <li><h3>WPS Estacionamentos, técnico de automação</h3><div class="when">Janeiro a julho de 2025</div><p>Instalação, manutenção e suporte de controle de acesso e pagamento no Vale Sul Shopping: cancelas, sensores, terminais de autoatendimento e sistemas de gestão.</p></li>
+    <li><h3>CPQD, residência tecnológica</h3><div class="when">Novembro de 2023 a junho de 2024</div><p>Capacitação em IA, IoT e segurança cibernética, apoiada pelo MCTI e Softex, com projetos reais em PBL na área de tecnologia de fala.</p></li>
+    <li><h3>Controlart, analista de suporte técnico</h3><div class="when">Agosto de 2020 a novembro de 2023</div><p>Soluções de casa inteligente. Atendimento e documentação de chamados, e colaboração com desenvolvedores e gerentes de projeto na integração de sistemas e equipamentos.</p></li>
+  </ol>
+</section>
+
+<section class="cols">
+  <div><h2>Formação</h2><p><b>Bacharelado em Engenharia Elétrica</b><br>UNIVAP, 2021 a 2026</p><p><b>Especialização em Inteligência Artificial</b><br>PUC Campinas, 2023: aprendizado de máquina, Python, ciência de dados e tecnologias de fala</p><p><b>Técnico em Eletrônica</b><br>CEPHAS, 2015 a 2016</p></div>
+  <div><h2>Certificações</h2><ul class="plain"><li>Controladores lógicos programáveis (SENAI)</li><li>Automação predial e comandos elétricos</li><li>NR10</li><li>Acionamento eletrônico de máquinas elétricas</li><li>Revit avançado (Autodesk)</li><li>AutoCAD e Office</li></ul></div>
+  <div><h2>Ferramentas</h2><ul class="plain"><li>Revit e Dynamo</li><li>Autodesk ReCap</li><li>AutoCAD</li><li>Python</li><li>Análise de dados e IA</li></ul></div>
+</section>
+
+<section id="contato"><h2>Contato</h2><p><a href="mailto:amorimdutra.carlos@gmail.com">amorimdutra.carlos@gmail.com</a><br>12 99229-0267<br>Mirandópolis, SP</p></section>
+</main>
+<script>
+const D={"tun":"<p>Simulação do túnel será carregada a partir da versão completa do portfólio.</p>","casa":"<p>Simulação da casa inteligente será carregada a partir da versão completa do portfólio.</p>"};
+document.querySelectorAll('[data-sim]').forEach(b=>b.onclick=()=>{let f=b.parentNode.querySelector('iframe');if(f){f.remove();b.textContent='Abrir simulação';return}f=document.createElement('iframe');f.title=b.parentNode.querySelector('h3').textContent;f.srcdoc=D[b.dataset.sim];b.parentNode.appendChild(f);b.textContent='Fechar simulação'});
+document.getElementById('open').onclick=e=>{const f=document.createElement('iframe');f.title='Simulação 3D da subestação';f.src='subestacao.html';document.getElementById('slot').appendChild(f);e.target.remove()};
+</script>
+</body>
+</html>
